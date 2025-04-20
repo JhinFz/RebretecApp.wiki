@@ -22,9 +22,12 @@ Por defecto el correo es: [admin@admin.com](mailto:admin@admin.com) y contraseñ
 
 
 ## 🧭 Navegación general
-- Menú principal
-- Panel de control
-- Elementos visibles según el rol
+- [Ir a Instalación](#instalación)
+- [Aprobar la creación de una cuenta de usuario.](#Aprobar-la-creación-de-una-cuenta-de-usuario.)
+- Recibir y aprobar solicitudes de mantenimiento.
+- Seguimiento del progreso de atención de la solicitud.
+- Asignación de un nuevo técnico.
+- Generación de Reportes.
 
 ## 🛠 Funcionalidades principales
 ### Aprobar la creación de una cuenta de usuario.
