@@ -4,8 +4,9 @@
 Breve descripción del rol y las tareas que puede realizar en la plataforma.
 
 ## 🔐 Acceso al sistema
-- Cómo ingresar (URL, credenciales).
-- Recomendaciones de seguridad.
+
+![image](https://github.com/user-attachments/assets/e07a4f69-a931-482f-8c30-954716671aee)
+
 
 ## 🧭 Navegación general
 - Menú principal
