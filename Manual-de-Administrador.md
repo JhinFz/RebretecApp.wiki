@@ -4,6 +4,15 @@
 
 El rol de administrador tiene la capacidad de gestionar las solicitudes recibidas, asignar personal capacitado para su atención y supervisar el progreso del servicio de mantenimiento asociado a cada solicitud.
 
+## 🧭 Navegación general
+- [Acceso al sistema](#acceso)
+- [Aprobar la creación de una cuenta de usuario](#aprobar-cuenta)
+- [Recibir y aprobar solicitudes de mantenimiento](#aprobar-solicitudes)
+- [Seguimiento del progreso de atención de la solicitud](#seguimiento)
+- [Asignación de un nuevo técnico](#asignar-tecnico)
+- [Generación de reportes](#reportes)
+
+<a name="acceso"></a>
 ## 🔐 Acceso al sistema
 
 1. En la página principal, dar click al botón “Ingresar”:
@@ -20,21 +29,12 @@ Por defecto el correo es: [admin@admin.com](mailto:admin@admin.com) y contraseñ
 
 ![image](https://github.com/user-attachments/assets/4e467766-e283-46c0-8578-6055c07c3d3d)
 
-
-## 🧭 Navegación general
-- [Ir a Instalación](#instalación)
-- [Aprobar la creación de una cuenta de usuario.](#Aprobar-la-creación-de-una-cuenta-de-usuario.)
-- Recibir y aprobar solicitudes de mantenimiento.
-- Seguimiento del progreso de atención de la solicitud.
-- Asignación de un nuevo técnico.
-- Generación de Reportes.
-
 ## 🛠 Funcionalidades principales
+<a name="aprobar-cuenta"></a>
 ### Aprobar la creación de una cuenta de usuario.
 1. Acceder a la pestaña “Creación/Aprobación” en el menú lateral izquierdo.
 
 ![image](https://github.com/user-attachments/assets/2cdf7381-5b37-4c37-ae55-918d18dbd68a)
-
 
 2. Aparecerá una lista de usuarios tanto para los usuarios con rol Técnico como usuarios de rol Institución (solicitante) al deslizar hacia abajo en la página.
 
@@ -46,6 +46,7 @@ Por defecto el correo es: [admin@admin.com](mailto:admin@admin.com) y contraseñ
 
 ![image](https://github.com/user-attachments/assets/b4acd7df-b216-4bcc-a0a8-8ed2e62f5c09)
 
+<a name="aprobar-solicitudes"></a>
 ### Recibir y aprobar solicitudes de mantenimiento.
 
 1. Seleccionar la pestaña “Solicitudes Recibidas” en el panel lateral izquierdo.
@@ -61,7 +62,7 @@ Por defecto el correo es: [admin@admin.com](mailto:admin@admin.com) y contraseñ
 ![image](https://github.com/user-attachments/assets/c3a5a0ae-29d1-4e18-b232-b72131fd13b2)
 
 Puede usar el buscador o seleccionar al técnico de la lista desplegada, posteriormente se podrá “Aprobar” la solicitud con el botón correspondiente.
-
+<a name="seguimiento"></a>
 ### Seguimiento del progreso de atención de la solicitud.
 
 1. Seleccionar la pestaña “Seguimiento de solicitudes” para visualizar todas las solicitudes que fueron aprobadas y su estado de cumplimiento, así como detalles generales de la solicitud.
@@ -84,7 +85,7 @@ Puede usar el buscador o seleccionar al técnico de la lista desplegada, posteri
 5. Para visualizar las actividades correctivas, utilizar el botón “Mantenimientos”.
 
 ![image](https://github.com/user-attachments/assets/ff8fedf8-aee6-4d5f-8ed3-067fb76461ed)
-
+<a name="asignar-tecnico"></a>
 ### Asignación de un nuevo técnico.
 
 1. En caso de necesitar cambiar la responsabilidad de la atención de una solicitud, es posible mediante el botón “Asignar nuevo técnico” en la pestaña “Seguimiento de solicitudes”.
@@ -94,7 +95,7 @@ Puede usar el buscador o seleccionar al técnico de la lista desplegada, posteri
 2. Y se procede con la selección del usuario Técnico que se necesite.
 
 ![image](https://github.com/user-attachments/assets/96029a6e-1f10-48ee-bcd2-648aacf26816)
-
+<a name="reportes"></a>
 ### Generación de Reportes.
 
 1. En la pestaña “Reportes” del menú lateral, se encuentra la página para generación de reportes.
