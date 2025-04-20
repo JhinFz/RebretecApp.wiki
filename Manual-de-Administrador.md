@@ -1,4 +1,4 @@
-# 👤 Manual para [ROL]
+# 👑👤 Manual para Administrador
 
 ## 📌 Introducción
 Breve descripción del rol y las tareas que puede realizar en la plataforma.
