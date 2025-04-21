@@ -4,10 +4,17 @@
 Breve descripción del rol y las tareas que puede realizar en la plataforma.
 
 ## 🧭 Navegación general
-- Menú principal
-- Panel de control
-- Elementos visibles según el rol
 
+- [Acceso al sistema](#acceso)
+- [Comprobar solicitudes asignadas](#comprobar-solicitudes)
+- [Iniciar atención de la solicitud](#iniciar-atencion)
+- [Registro de dispositivos](#registro-dispositivos)
+- [Registro de diagnósticos para un dispositivo](#registro-diagnosticos)
+- [Registro de mantenimiento (actividad correctiva)](#registro-mantenimiento)
+- [Finalizar atención de la solicitud](#finalizar-atencion)
+- [Generación de reportes](#reportes)
+
+<a name="acceso"></a>
 ## 🔐 Acceso al sistema
 
 ### Registro de usuario
@@ -40,6 +47,7 @@ Llenar los campos adicionales desplegados y dar click en el botón “REGISTRARS
 
 ## 🛠 Funcionalidades principales
 
+<a name="comprobar-solicitudes"></a>
 ### Comprobar solicitudes asignadas.
 1. Ingresar a la pestaña “Solicitudes Asignadas” en el menú lateral izquierdo.
 
@@ -52,8 +60,9 @@ Llenar los campos adicionales desplegados y dar click en el botón “REGISTRARS
 3. Se mostrará todos los detalles de la solicitud, y mediante el botón “Comenzar Atención” se puede iniciar la atención de la solicitud (la cual dirige al “Formulario de Acciones”).
 
 ![image](https://github.com/user-attachments/assets/da84b88d-1abd-4487-ac7e-b9a5d078318c)
-
+<a name="iniciar-atencion"></a>
 ### Iniciar atención de la solicitud.
+
 1. Mediante el botón “Comenzar Atención”
 
 ![image](https://github.com/user-attachments/assets/da84b88d-1abd-4487-ac7e-b9a5d078318c)
@@ -63,7 +72,7 @@ Llenar los campos adicionales desplegados y dar click en el botón “REGISTRARS
 ![image](https://github.com/user-attachments/assets/6c530288-c6e5-4fe6-a81f-dc0be8e28f9f)
 
 En esta sección se puede registrar los dispositivos afectados por cada laboratorio, así como su respectivo diagnóstico y actividad correctiva. En forma de una tabla se presenta detalles básicos del dispositivo así como los estados de atención “diagnosticado/corregido” .
-
+<a name="registro-dispositivos"></a>
 ### Registro de dispositivos.
 
 1. Para registrar un dispositivo, dar click en el botón “Registrar Nuevo Dispositivo”
@@ -82,6 +91,7 @@ En esta sección se puede registrar los dispositivos afectados por cada laborato
 
 ![image](https://github.com/user-attachments/assets/41e7ab2b-5458-49d0-99f6-ce80cb91a439)
 
+<a name="registro-diagnosticos"></a>
 ### Registro de diagnósticos para un dispositivo.
 
 1. Dar click en el botón “Diagnóstico”, para iniciar el registro de diagnósticos para el dispositivo seleccionado.
@@ -99,8 +109,8 @@ En esta sección se puede registrar los dispositivos afectados por cada laborato
 4. En caso de necesitar eliminar un diagnóstico, utilice el botón rojo con símbolo de tacho de basura.
 
 ![image](https://github.com/user-attachments/assets/cb97cab1-4847-473d-add4-497f3b2d20fd)
-
-### Registro de Mantenimiento (Actividad correctiva)
+<a name="registro-mantenimiento"></a>
+### Registro de Mantenimiento (Actividad correctiva).
 
 1. Para iniciar el registro de actividades correctivas de un dispositivo, debe dar click en el botón “Mantenimiento”.
 
@@ -117,7 +127,7 @@ En esta sección se puede registrar los dispositivos afectados por cada laborato
 4. En la sección inferior de la página de registro, se presentarán las actividades correctivas (mantenimiento). En caso de necesitar eliminar una actividad, utilice el botón rojo con símbolo de tacho de basura que se ubica al lado derecho de la actividad.
 
 ![image](https://github.com/user-attachments/assets/90af3419-cd3d-40b8-879c-a5c373115707)
- 
+ <a name="finalizar-atencion"></a>
 ### Finalizar atención de la solicitud.
 
 1. Una vez se haya registrado todos los diagnósticos y actividades de mantenimiento para cada dispositivo, se mostrará un botón con el cuál se podrá finalizar el servicio.
@@ -125,7 +135,7 @@ En esta sección se puede registrar los dispositivos afectados por cada laborato
 ![image](https://github.com/user-attachments/assets/93e3fe35-1d03-43f2-a849-54531d92e10f)
 
 Hacer click sobre el botón “Finalizar Atención” para desvincularse de la solicitud y habilitar su cuenta para la asignación de una nueva solicitud.
-
+<a name="reportes"></a>
 ### Generación de Reportes.
 
 1. En la pestaña “Reportes” del menú lateral, se encuentra la página para generación de reportes.
