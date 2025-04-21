@@ -19,11 +19,11 @@ El Institución (Solicitante) puede ingresar a la aplicación web y enviar una s
 
 2. Ingresar los datos solicitados y seleccionar “Institución Educativa” en la opción “Elija el tipo de Usuario:”
 
-![image](https://github.com/user-attachments/assets/9fb946bb-5f20-4e29-9280-205762794c02)
+![image](https://github.com/user-attachments/assets/03fe2207-faa2-4c37-b341-30e984ce7766)
 
 Llenar los campos adicionales desplegados y dar click en el botón “REGISTRARSE”
  
-![image](https://github.com/user-attachments/assets/5a9ffacb-f6f3-4eb5-be75-e4081e4cfb5d)
+![image](https://github.com/user-attachments/assets/2adabd26-9688-4f43-a9aa-dd1bbfb92ca7)
 
 ### Ingreso del usuario
 
